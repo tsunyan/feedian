@@ -1,5 +1,5 @@
 charset-normalizer==3.5.3
-lxml==6.2.0
+lxml==6.2.1
 Pillow==13.0.0
 playwright==1.65.2
 pypdf==7.2.0
